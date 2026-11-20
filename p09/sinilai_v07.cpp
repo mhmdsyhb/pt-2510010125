@@ -1,5 +1,5 @@
 // SiNilai v0.7: hasil memecah v0.6 menjadi sembilan fungsi kecil (refactoring).
-// Satu fungsi satu tugas; data dibagi lewat parameter dan return, bukan variabel global.
+// Satu fungsi satu tugas; data dibagi lewat parameter dan return, bukan variabel global..
 #include <algorithm>
 #include <cctype>
 #include <iomanip>
